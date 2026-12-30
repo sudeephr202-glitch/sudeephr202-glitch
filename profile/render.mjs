@@ -39,6 +39,7 @@ for (const [theme, c] of Object.entries(palettes)) {
   for (const { key } of rows.flat())
     await writeFile(new URL(key + '-' + theme + '.svg', destination), await factories[key]());
 }
+const portfolioUrl = `https://${cfg.username}.github.io/${cfg.username}/`;
 const md = rows
   .map((row) => {
     const width = { 1: 100, 2: 49, 4: 23 }[row.length];
@@ -52,7 +53,10 @@ const md = rows
           return href ? `<a href="${esc(href)}">${pic}</a>` : pic;
         })
         .join('\n') +
-      '\n</p>'
+      '\n</p>' +
+      (row[0].key === 'header'
+        ? `\n\n<div align="center"><a href="${esc(portfolioUrl)}"><strong>Explore my interactive portfolio ↗</strong></a></div>`
+        : '')
     );
   })
   .join('\n\n');

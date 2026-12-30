@@ -1,6 +1,6 @@
 # Sudeep H R · Animated portfolio and GitHub profile
 
-Open **index.html** directly in a recent browser. It contains the whole website including fonts, artwork, data and the README preview. You can view it offline. Repository and social links open external sites when selected. Your GitHub profile displays the SVG cards from README.md. Hosting the interactive website separately is optional.
+Open **index.html** directly in a recent browser. It contains the whole website including fonts, artwork, data and the README preview. You can view it offline. Repository and social links open external sites when selected. Your GitHub profile displays the SVG cards from README.md. The [live portfolio](https://sudeephr202-glitch.github.io/sudeephr202-glitch/) is hosted on GitHub Pages.
 
 - Switch between Pixels, Dots and ASCII below the portrait. Use Replay to watch it form again or Pause to stop animation across the page. The site starts with motion off if your device requests reduced motion.
 - Choose the grid or list in Selected projects. Click a project title to see more, choose Source to open its code, or press Escape to close a dialog.
@@ -8,33 +8,11 @@ Open **index.html** directly in a recent browser. It contains the whole website 
 
 Open **preview.html** for a separate, README-only view. The Dark and Light switches work offline. The preview includes 16 cards per theme and runs a 12-second loop. Your system's reduced-motion preference shows the completed cards. No profile changes happen when you preview it.
 
-## Publish from Windows
+## Update the published portfolio
 
-Your GitHub username is **sudeephr202-glitch**. The special profile repository must be named **sudeephr202-glitch** under that same account.
+The [profile repository](https://github.com/sudeephr202-glitch/sudeephr202-glitch) powers both the GitHub README and the interactive site. Start with an up-to-date copy of main. Edit the source files in **profile** and push your changes. Keep the public contact details in **profile/config.json** up to date.
 
-1. Open [your profile repository](https://github.com/sudeephr202-glitch/sudeephr202-glitch). If it does not exist, [create it](https://github.com/new?name=sudeephr202-glitch) as a public repository and select **Add a README file**.
-2. Open PowerShell in a folder outside the extracted ZIP. Clone the new repository and enter it.
-
-   ```powershell
-   git clone https://github.com/sudeephr202-glitch/sudeephr202-glitch.git
-   Set-Location .\sudeephr202-glitch
-   ```
-
-3. If the repository already has a personal README, copy it somewhere safe first. Copy the contents of the extracted project folder into the cloned folder, including **.github** and **.gitignore**. The root should contain index.html, README.md, package.json, package-lock.json and profile. Avoid putting a second project folder inside the clone.
-4. Check profile/config.json. Your email and social URLs will be public in the README. The supplied avatar is a small 40 × 40 grayscale face crop. Keep any full-resolution originals outside the repository.
-5. Review the files and push when ready.
-
-   ```powershell
-   git add .github .gitignore profile index.html README.md package.json package-lock.json SETUP.md
-   git status
-   git commit -m "Build my animated profile README"
-   git push origin main
-   ```
-
-6. Open [Actions](https://github.com/sudeephr202-glitch/sudeephr202-glitch/actions) and choose **Profile cards**. If needed, click **Run workflow** on main. The workflow only commits index.html, README.md and profile/cards when they change. If a write is refused, check repository Actions permissions and branch rules.
-7. Check [your profile](https://github.com/sudeephr202-glitch) after the workflow succeeds. Allow time for cached images to refresh.
-
-The footer is an animation. It does not run a Git command. The sample numbers disappear on a successful real-data render. No hosted service or third-party stats badge is required.
+The [Profile cards workflow](https://github.com/sudeephr202-glitch/sudeephr202-glitch/actions/workflows/profile-cards.yml) fetches GitHub activity, tests the project, rebuilds the README and cards, and deploys the standalone index.html. In Settings → Pages, keep the source set to **GitHub Actions**. To retry a refresh, choose **Run workflow** on main. Check both the cards and deploy jobs.
 
 ## Edit and test
 

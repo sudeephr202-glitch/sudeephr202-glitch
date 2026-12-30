@@ -8,7 +8,9 @@ assert.equal(files.length, 32);
 const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
 assert.equal((readme.match(/<picture>/g) || []).length, 16);
 assert.equal((readme.match(/<img [^>]+alt="[^"]+"/g) || []).length, 16);
-assert.equal((readme.match(/<a href=/g) || []).length, 8);
+assert.equal((readme.match(/<a href=/g) || []).length, 9);
+const portfolioUrl = `https://${config.username}.github.io/${config.username}/`;
+assert(readme.includes(`href="${portfolioUrl}"`));
 assert.equal((readme.match(/prefers-color-scheme: dark/g) || []).length, 16);
 assert.equal((readme.match(/prefers-color-scheme: light/g) || []).length, 16);
 for (const url of [...config.projects.map((p) => p.url), ...config.links.map((l) => l[1])]) {
@@ -55,6 +57,7 @@ for (const file of files) {
 }
 console.log('All 32 SVGs passed XML, animation, font, label and README checks.');
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+assert(html.includes(`href="${portfolioUrl}"`));
 const payload = JSON.parse(html.match(/<script type="application\/json" id="payload">([^<]+)<\/script>/)[1]);
 assert.equal(payload.pixels.length, 1600);
 assert.equal(payload.days.length, 365);

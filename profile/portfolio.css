@@ -43,6 +43,9 @@
   --shade: rgba(245, 120, 74, 0.14);
   color-scheme: light;
 }
+main {
+  overflow-x: clip;
+}
 body {
   margin: 0;
   font: 400 1rem/1.6 var(--body);
@@ -1004,6 +1007,11 @@ body:has(dialog[open]) {
 }
 .reader a {
   display: contents;
+}
+.reader div[align='center'] {
+  margin-bottom: 14px;
+  color: var(--accent);
+  text-decoration: underline;
 }
 .reader img {
   height: auto;

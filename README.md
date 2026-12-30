@@ -4,6 +4,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Sudeep H R · AI &amp; Data Science student · Cybersecurity · Bengaluru, India"></picture>
 </p>
 
+<div align="center"><a href="https://sudeephr202-glitch.github.io/sudeephr202-glitch/"><strong>Explore my interactive portfolio ↗</strong></a></div>
+
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="now — Building a network intrusion detector with Python. this week — Learning packet analysis and SOC alert triage. Aug 2026 — Built a dashboard for tracking cybersecurity labs. 2024 — Started AI &amp; Data Science at Don Bosco Institute of Technology"></picture>
 </p>
@@ -13,12 +15,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. 318 commits, 24 PRs, 13 issues over 365 days. 42 stars, 16 public non-fork repos, 37 followers."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Language share: Python 44%, JavaScript 23%, HTML 14%, Java 9%, CSS 7%, Other 3%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="125 commits, 0 PRs, 0 issues over 365 days. 0 stars, 8 public non-fork repos, 0 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Language share: HTML 75%, JavaScript 14%, CSS 5%, Python 5%, Jupyter Notebook 1%, PHP &lt;1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 1034 contributions in 365 days. Current streak 6 days. Longest streak 19 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="131 contributions in 365 days. Current streak 1 days. Longest streak 23 days."></picture>
 </p>
 
 <p align="center">

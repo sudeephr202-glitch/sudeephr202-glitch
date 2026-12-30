@@ -12,13 +12,14 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/profile-cards.yml'
-permissions:
-  contents: write
+permissions: {}
 concurrency:
   group: profile-cards-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   cards:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -45,3 +46,24 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh profile cards"
           git push
+      - name: Prepare standalone website
+        run: |
+          mkdir _site
+          cp index.html _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: cards
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish portfolio to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
