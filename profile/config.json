@@ -1,0 +1,110 @@
+{
+  "username": "sudeephr202-glitch",
+  "name": "SUDEEP",
+  "fullName": "Sudeep H R",
+  "role": "AI & Data Science student · Cybersecurity",
+  "location": "Bengaluru, India",
+  "portrait": {
+    "file": "avatar.jpg",
+    "crop": null,
+    "emptyAbove": 246
+  },
+  "about": [
+    {
+      "message": "Building a network intrusion detector with Python",
+      "date": "now"
+    },
+    {
+      "message": "Learning packet analysis and SOC alert triage",
+      "date": "this week"
+    },
+    {
+      "message": "Built a dashboard for tracking cybersecurity labs",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "Started AI & Data Science at Don Bosco Institute of Technology",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    ["Python", "siPython"],
+    ["Java", "siOpenjdk"],
+    ["JavaScript", "siJavascript"],
+    ["React", "siReact"],
+    ["Node.js", "siNodedotjs"],
+    ["Django", "siDjango"],
+    ["Flask", "siFlask"],
+    ["scikit-learn", "siScikitlearn"],
+    ["Linux", "siLinux"],
+    ["Wireshark", "siWireshark"],
+    ["TryHackMe", "siTryhackme"],
+    ["Git", "siGit"],
+    ["GitHub", "siGithub"],
+    ["MySQL", "siMysql"],
+    ["MongoDB", "siMongodb"],
+    ["HTML", "siHtml5"]
+  ],
+  "projects": [
+    {
+      "repo": "ml-network-intrusion-detector",
+      "url": "https://github.com/sudeephr202-glitch/ml-network-intrusion-detector",
+      "description": "Classifies network traffic and visualizes suspicious connections in Streamlit.",
+      "language": "Python",
+      "color": "#4389BD",
+      "tags": ["scikit-learn", "NSL-KDD"],
+      "title": "Network Intrusion Detector",
+      "category": "Security",
+      "art": "signal",
+      "detail": "This Streamlit dashboard compares how classifiers label connections in the NSL-KDD dataset. It shows which normal connections triggered false alarms and which attacks the models missed."
+    },
+    {
+      "repo": "cyber-roadmap",
+      "url": "https://github.com/sudeephr202-glitch/cyber-roadmap",
+      "description": "Tracks daily labs and weekly goals across a seven-month cybersecurity study plan.",
+      "language": "HTML",
+      "color": "#E34C26",
+      "tags": ["MongoDB", "Node.js"],
+      "title": "Cyber Roadmap",
+      "category": "Learning tools",
+      "art": "route",
+      "detail": "A seven-month cybersecurity plan breaks down into daily tasks, weekly labs and monthly milestones. The dashboard uses MongoDB to save progress between sessions."
+    },
+    {
+      "repo": "Smart-Crop-Advisory-System-for-Small-and-Marginal-Farmers",
+      "url": "https://github.com/sudeephr202-glitch/Smart-Crop-Advisory-System-for-Small-and-Marginal-Farmers",
+      "description": "Helps farmers choose crops, check market prices and understand visible crop symptoms.",
+      "language": "JavaScript",
+      "color": "#D8B932",
+      "tags": ["React", "Gemini"],
+      "title": "Smart Crop Advisory",
+      "category": "Agriculture",
+      "art": "leaf",
+      "detail": "Small and marginal farmers can compare crops using soil, rainfall and local weather information. The app brings crop advice, market prices and visible symptoms into one place."
+    },
+    {
+      "repo": "wastestats",
+      "url": "https://github.com/sudeephr202-glitch/wastestats",
+      "description": "Explores how municipal waste volumes vary using log-normal fits and bootstrap intervals.",
+      "language": "JavaScript",
+      "color": "#D8B932",
+      "tags": ["React", "Statistics"],
+      "title": "WasteStats",
+      "category": "Data science",
+      "art": "bars",
+      "detail": "Municipal waste can vary widely from day to day. This project uses a log-normal distribution and bootstrap confidence intervals to show the uncertainty behind a single average."
+    }
+  ],
+  "links": [
+    ["Instagram", "https://www.instagram.com/sudeep_H_R/", "siInstagram"],
+    ["GitHub", "https://github.com/sudeephr202-glitch", "siGithub"],
+    ["LinkedIn", "https://www.linkedin.com/in/sudeep-hr-202k/", "siLinkedin"],
+    ["Email", "mailto:sudeephr202@gmail.com", "mail"]
+  ],
+  "portfolio": {
+    "intro": "I’m a final-year AI & Data Science student. I build cybersecurity tools and use machine learning to spot unusual network traffic.",
+    "timezone": "Asia/Kolkata",
+    "focus": "Cybersecurity & AI",
+    "contact": "Interested in a project or an internship opportunity? I’d love to hear from you."
+  }
+}

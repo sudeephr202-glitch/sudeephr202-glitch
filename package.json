@@ -1,0 +1,25 @@
+{
+  "name": "sudeep-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "test": "node --test profile/*.test.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "@fontsource-variable/space-grotesk": "6.0.2",
+    "@fontsource/jetbrains-mono": "5.2.6",
+    "saxes": "6.0.0",
+    "sharp": "0.34.5",
+    "simple-icons": "15.20.0",
+    "subset-font": "2.5.0"
+  }
+}
